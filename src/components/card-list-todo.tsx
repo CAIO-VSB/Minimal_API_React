@@ -42,10 +42,10 @@ export function CardListTodo() {
       <Button onClick={handleGetTodo} className={"w-50"}>
         {loading ? 'Buscando todoList' : 'Buscar todoListC#'}
       </Button>
-      <div>
+      <div className="p-5">
         <ul>
           {items?.map((item) => {
-            return <li key={item.id}>ID: {item.id} - Nome: {item.name} - Iscomplete: {item.isComplete}</li>
+            return <li key={item.id}>ID: {item.id} - Nome: {item.name} - Iscomplete: {item.isComplete ? 'Completada' : 'Não completada'}</li>
           })}
         </ul>
       </div>
